@@ -4,7 +4,7 @@ São três peças que trabalham juntas:
 
 | Peça | O que faz | Onde está |
 |---|---|---|
-| **Site responsivo** | Apresenta o projeto, a galeria das obras, o que doar, onde doar e os resultados | pasta `site/` |
+| **Site responsivo** | Apresenta o projeto, a galeria das obras, o que doar, onde doar e os resultados | raiz do repositório (index.html, style.css, script.js, config.js, img/) |
 | **Google Forms** | Recebe as doações (nome, bairro, o que vai doar, quantidade, peso, data, entrega) | criado pelo script da pasta `google/` |
 | **Planilha-painel** | Junta as respostas, a pesagem real e a presença nas oficinas, e mostra metas e gráficos | criada pelo mesmo script |
 
@@ -37,21 +37,21 @@ Faça na ordem abaixo. Leva uns 30 minutos.
 
 ## 3. Personalizar o site (10 min)
 
-Abra `site/config.js` no Bloco de Notas ou no VS Code e troque:
+Abra `config.js` no Bloco de Notas ou no VS Code e troque:
 
 - `grupoCultural`, `empresa`, `escola` e `cidade` pelos nomes reais.
 - `linkFormulario`: o link do formulário (da aba **Links**, primeira linha). O site passa a mostrar o formulário dentro da página.
 - `linkPainelCSV`: o link do passo 2. Os números da seção "Resultados" passam a vir da planilha.
 - `pontoColeta`: endereço e horário. Para o mapa, abra o Google Maps, procure a escola e clique em **Compartilhar > Incorporar um mapa**. Do código que aparece, copie só o endereço que está dentro de `src="..."` e cole em `mapaEmbed`.
 - `contato`: WhatsApp (só números, com 55 e o DDD), Instagram e e-mail. Os que ficarem vazios não aparecem.
-- `obras`: quando tiver as fotos das peças, coloque-as em `site/img/` (ex.: `obra-1.jpg`) e troque o `arquivo` e o `titulo`. As imagens que estão lá agora são **só exemplos**.
+- `obras`: quando tiver as fotos das peças, coloque-as em `img/` (ex.: `obra-1.jpg`) e troque o `arquivo` e o `titulo`. As imagens que estão lá agora são **só exemplos**.
 
-Para ver o resultado, dê dois cliques em `site/index.html`.
+Para ver o resultado, dê dois cliques em `index.html`.
 
 ## 4. Publicar o site grátis no GitHub Pages (5 min)
 
 1. No GitHub, crie um repositório público chamado `lixo-eletronico-vira-arte`.
-2. Clique em **Add file > Upload files** e arraste **o conteúdo** da pasta `site/` (index.html, style.css, script.js, config.js e a pasta img). Clique em **Commit changes**.
+2. Clique em **Add file > Upload files** e arraste **o conteúdo** da raiz do repositório (index.html, style.css, script.js, config.js, img/) (index.html, style.css, script.js, config.js e a pasta img). Clique em **Commit changes**.
 3. Vá em **Settings > Pages**. Em "Branch", escolha **main** e **/(root)** e clique em **Save**.
 4. Em 1 ou 2 minutos, o site fica no ar em `https://elsondev-backend.github.io/lixo-eletronico-vira-arte/`.
 
