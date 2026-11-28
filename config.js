@@ -11,7 +11,7 @@ window.CONFIG = {
 
   // Link do Google Forms (o script do Google mostra esse link na aba "Links").
   // Enquanto estiver vazio, o botão "Quero doar" mostra um aviso.
-  linkFormulario: "",
+  linkFormulario: "https://docs.google.com/forms/d/e/1FAIpQLSfMCO1BeorsG1rKuCpYgHqrl-kHFxn-WWk0zwHqLsj4NTV4vQ/viewform?usp=sharing&ouid=109823458077100580446",
 
   // Link CSV da aba "Site" da planilha (Arquivo > Compartilhar > Publicar na Web > aba Site > CSV).
   // Enquanto estiver vazio, o painel mostra os números de exemplo abaixo.
