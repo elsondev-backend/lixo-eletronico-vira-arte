@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lixo Eletrônico vira Arte</title>
+<meta name="description" content="Projeto de extensão: coleta de lixo eletrônico que vira arte. Doe seus eletrônicos velhos e veja as obras do grupo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313233A'/%3E%3Cpath d='M8 22l5-12 5 8 3-4 3 8' stroke='%23F5B800' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-in">
+    <a href="#inicio" class="marca"><span class="marca-ic" aria-hidden="true"></span><span>Lixo Eletrônico <b>vira Arte</b></span></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#projeto">O projeto</a>
+      <a href="#aceitamos">O que doar</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#painel">Resultados</a>
+      <a href="#onde">Onde doar</a>
+      <a href="#doar" class="btn btn-sm">Quero doar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="container hero-in">
+    <div>
+      <p class="selo">Projeto de Extensão · Engenharia de Software</p>
+      <h1>Seu eletrônico velho pode virar <span>arte</span>.</h1>
+      <p class="lead">Celular quebrado, cabo, teclado, placa de computador: a gente coleta, a <b data-c="empresa"></b> recicla do jeito certo e o grupo <b data-c="grupoCultural"></b> transforma parte das peças em obras de arte.</p>
+      <div class="hero-acoes">
+        <a href="#doar" class="btn">Quero doar</a>
+        <a href="#galeria" class="btn btn-claro">Ver as obras</a>
+      </div>
+    </div>
+    <img class="hero-img" src="img/obra-1.svg" alt="Obra de arte feita com placas de circuito">
+  </div>
+</section>
+
+<section id="projeto" class="secao">
+  <div class="container">
+    <h2>Como funciona</h2>
+    <div class="cards3">
+      <article class="card"><span class="num">1</span><h3>Você doa</h3><p>Preencha o formulário e leve o eletrônico ao ponto de coleta na <b data-c="escola"></b>.</p></article>
+      <article class="card"><span class="num">2</span><h3>A arte nasce</h3><p>Os artesãos escolhem peças como teclas, placas e fios e criam obras que são expostas na escola.</p></article>
+      <article class="card"><span class="num">3</span><h3>O resto é reciclado</h3><p>Tudo o que não vira arte vai para a <b data-c="empresa"></b>, que separa e recicla com segurança.</p></article>
+    </div>
+    <div class="alerta">
+      <h3>Por que não jogar no lixo comum?</h3>
+      <p>Eletrônicos têm metais pesados, como chumbo, mercúrio e cádmio, que contaminam o solo e a água. Eles também têm cobre, alumínio, ouro e plástico que podem ser reaproveitados. A Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos) e o Decreto nº 10.240/2020 mandam que esse lixo volte para a reciclagem.</p>
+    </div>
+  </div>
+</section>
+
+<section id="aceitamos" class="secao secao-cinza">
+  <div class="container dois">
+    <div>
+      <h2>O que você pode doar</h2>
+      <ul class="lista-ok">
+        <li>Celulares, tablets e carregadores</li>
+        <li>Computadores, notebooks e peças (placas, HDs, memórias)</li>
+        <li>Teclados, mouses, fones e caixas de som</li>
+        <li>Cabos, fios e controles remotos</li>
+        <li>Rádios, videogames e pequenos eletrônicos</li>
+        <li>Impressoras, monitores e TVs (combine a entrega antes)</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Cuidados antes de doar</h2>
+      <ul class="lista-atencao">
+        <li><b>Apague seus dados</b> do celular e do computador e tire o chip e o cartão de memória.</li>
+        <li><b>Pilhas e baterias</b> vão separadas, em saco plástico. Bateria estufada não pode ser furada nem amassada.</li>
+        <li><b>Não desmonte</b> monitores e TVs antigos (de tubo). A empresa faz isso com segurança.</li>
+        <li>Itens grandes ou em grande quantidade: marque "preciso de retirada" no formulário.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="secao">
+  <div class="container">
+    <h2>Galeria das obras</h2>
+    <p class="sub">Peças criadas pelo grupo <b data-c="grupoCultural"></b> com o lixo eletrônico doado pela comunidade.</p>
+    <div class="galeria" id="galeria-lista"></div>
+  </div>
+</section>
+
+<section id="painel" class="secao secao-escura">
+  <div class="container">
+    <h2>Resultados da coleta</h2>
+    <p class="sub" id="painel-fonte">Números atualizados pela planilha do projeto.</p>
+    <div class="numeros">
+      <div class="numero"><strong id="n-doacoes">0</strong><span>doações registradas</span></div>
+      <div class="numero"><strong id="n-itens">0</strong><span>itens recebidos</span></div>
+      <div class="numero"><strong id="n-kg">0</strong><span>kg coletados</span></div>
+      <div class="numero"><strong id="n-pessoas">0</strong><span>pessoas na oficina</span></div>
+    </div>
+    <div class="metas">
+      <div class="meta"><div class="meta-txt"><span>Meta de coleta</span><span id="m-kg-txt">0 de 100 kg</span></div><div class="barra"><i id="m-kg"></i></div></div>
+      <div class="meta"><div class="meta-txt"><span>Meta de participantes</span><span id="m-p-txt">0 de 50 pessoas</span></div><div class="barra"><i id="m-p"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="doar" class="secao">
+  <div class="container doar">
+    <div>
+      <h2>Quero doar</h2>
+      <p>Leva 2 minutos. Você diz o que vai doar e quando pode entregar, e a gente organiza a coleta.</p>
+      <a class="btn" id="btn-form" href="#" target="_blank" rel="noopener">Abrir o formulário de doação</a>
+      <p class="aviso" id="aviso-form" hidden>O formulário ainda não foi ligado ao site. Coloque o link em <code>config.js</code> (campo <code>linkFormulario</code>).</p>
+    </div>
+    <div class="form-box" id="form-box" hidden><iframe id="form-iframe" title="Formulário de doação" loading="lazy"></iframe></div>
+  </div>
+</section>
+
+<section id="onde" class="secao secao-cinza">
+  <div class="container dois">
+    <div>
+      <h2>Onde doar</h2>
+      <p class="local"><b data-c="pontoColeta.nome"></b><br><span data-c="pontoColeta.endereco"></span></p>
+      <p><b>Horário:</b> <span data-c="pontoColeta.horario"></span></p>
+      <div class="contatos" id="contatos"></div>
+    </div>
+    <div class="mapa" id="mapa"><p>O mapa aparece aqui quando o link for colocado em <code>config.js</code>.</p></div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <h2>Quem faz o projeto</h2>
+    <div class="cards3 parceiros">
+      <article class="card"><h3>Grupo cultural</h3><p data-c="grupoCultural"></p><small>Cria as obras e conduz a oficina de arte.</small></article>
+      <article class="card"><h3>Reciclagem</h3><p data-c="empresa"></p><small>Recebe e recicla o lixo eletrônico.</small></article>
+      <article class="card"><h3>Ponto de coleta</h3><p data-c="escola"></p><small>Recebe as doações e a exposição.</small></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <p><b>Lixo Eletrônico vira Arte</b> · <span data-c="cidade"></span></p>
+    <p>Projeto de Extensão I – Engenharia de Software · Programa de Ação e Difusão Cultural · Elson Rocha Evangelista</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
