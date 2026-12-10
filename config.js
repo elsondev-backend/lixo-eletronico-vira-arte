@@ -27,7 +27,7 @@ window.CONFIG = {
   },
 
   contato: {
-    whatsapp: "",            // só números com DDD, ex.: 5571999999999
+    whatsapp: ["5571999079849", "5571991286466"],  // um ou mais números com 55 + DDD
     instagram: "",           // ex.: https://instagram.com/seugrupo
     email: "",
   },

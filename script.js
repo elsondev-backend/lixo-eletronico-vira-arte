@@ -47,7 +47,11 @@
   }
   var ct = C.contato || {}, box = document.getElementById('contatos');
   var add = function (href, txt) { var a = document.createElement('a'); a.href = href; a.textContent = txt; a.className = 'btn btn-sm btn-claro'; a.target = '_blank'; a.rel = 'noopener'; box.appendChild(a); };
-  if (ct.whatsapp) add('https://wa.me/' + ct.whatsapp.replace(/\D/g, ''), 'WhatsApp');
+  [].concat(ct.whatsapp || []).forEach(function (w) {
+    var d = String(w).replace(/\D/g, ''); if (!d) return;
+    var loc = d.replace(/^55/, ''), vis = '(' + loc.slice(0, 2) + ') ' + loc.slice(2, -4) + '-' + loc.slice(-4);
+    add('https://wa.me/' + d + '?text=' + encodeURIComponent('Olá! Vim pelo site do projeto Lixo Eletrônico vira Arte.'), 'WhatsApp ' + vis);
+  });
   if (ct.instagram) add(ct.instagram, 'Instagram');
   if (ct.email) add('mailto:' + ct.email, 'E-mail');
 
