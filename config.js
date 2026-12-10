@@ -15,7 +15,7 @@ window.CONFIG = {
   // Link CSV da aba "Site" da planilha (Arquivo > Compartilhar > Publicar na Web > aba Site > CSV).
   // Enquanto estiver vazio, o painel mostra os números de exemplo abaixo.
   linkPainelCSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRMl9gFiycC8FoNrapoTk407th-hK8C5KcwNCHNUdOGwWOmNVhIHG_lYkSCnoTl6qgpt1G_rNebDw4z/pub?gid=2000448447&single=true&output=csv",
-  painelExemplo: { doacoes: 18, itens: 65, kg: 48, metaKg: 100, pessoas: 0, metaPessoas: 50 },
+  painelExemplo: { doacoes: 18, itens: 65, kg: 48, metaKg: 100 },
 
   pontoColeta: {
     nome: "Laboratório do Ateliê da Cris – Ponto de Coleta",

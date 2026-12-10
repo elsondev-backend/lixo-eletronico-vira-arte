@@ -62,12 +62,9 @@
     document.getElementById('n-doacoes').textContent = fmt(d.doacoes);
     document.getElementById('n-itens').textContent = fmt(d.itens);
     document.getElementById('n-kg').textContent = fmt(d.kg);
-    document.getElementById('n-pessoas').textContent = fmt(d.pessoas);
-    var mk = n(d.metaKg) || 100, mp = n(d.metaPessoas) || 50;
+    var mk = n(d.metaKg) || 100;
     document.getElementById('m-kg').style.width = Math.min(100, n(d.kg) / mk * 100) + '%';
-    document.getElementById('m-p').style.width = Math.min(100, n(d.pessoas) / mp * 100) + '%';
     document.getElementById('m-kg-txt').textContent = fmt(d.kg) + ' de ' + fmt(mk) + ' kg';
-    document.getElementById('m-p-txt').textContent = fmt(d.pessoas) + ' de ' + fmt(mp) + ' pessoas';
   }
   mostrar(C.painelExemplo || {});
   if (C.linkPainelCSV) {
