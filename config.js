@@ -5,7 +5,6 @@
 window.CONFIG = {
   projeto: "Lixo Eletrônico vira Arte",
   grupoCultural: "Ateliê da Cris",
-  colaboradores: "Letícia Silva e Wesley Victor",
   escola: "Ateliê da Cris",
   cidade: "São Gonçalo – Salvador/BA",
 
