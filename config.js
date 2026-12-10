@@ -1,13 +1,13 @@
 /* ============================================================
    CONFIGURAÇÃO DO SITE – edite só este arquivo.
-   Troque os textos entre [colchetes] pelos dados reais.
+   Dados reais do projeto (relatório final de extensão, dez/2026).
    ============================================================ */
 window.CONFIG = {
   projeto: "Lixo Eletrônico vira Arte",
-  grupoCultural: "[Nome do Grupo de Artesanato]",
-  empresa: "[Nome da Empresa de Reciclagem]",
-  escola: "Escola Estadual [Nome da Escola]",
-  cidade: "[Bairro] – Salvador/BA",
+  grupoCultural: "Ateliê da Cris",
+  empresa: "recicladores parceiros",
+  escola: "Ateliê da Cris",
+  cidade: "São Gonçalo – Salvador/BA",
 
   // Link do Google Forms (o script do Google mostra esse link na aba "Links").
   // Enquanto estiver vazio, o botão "Quero doar" mostra um aviso.
@@ -16,14 +16,14 @@ window.CONFIG = {
   // Link CSV da aba "Site" da planilha (Arquivo > Compartilhar > Publicar na Web > aba Site > CSV).
   // Enquanto estiver vazio, o painel mostra os números de exemplo abaixo.
   linkPainelCSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRMl9gFiycC8FoNrapoTk407th-hK8C5KcwNCHNUdOGwWOmNVhIHG_lYkSCnoTl6qgpt1G_rNebDw4z/pub?gid=2000448447&single=true&output=csv",
-  painelExemplo: { doacoes: 0, itens: 0, kg: 0, metaKg: 100, pessoas: 0, metaPessoas: 50 },
+  painelExemplo: { doacoes: 18, itens: 65, kg: 48, metaKg: 100, pessoas: 0, metaPessoas: 50 },
 
   pontoColeta: {
-    nome: "Escola Estadual [Nome da Escola]",
-    endereco: "[Rua, número – Bairro, Salvador/BA]",
-    horario: "[Segunda a sexta, das 8h às 17h]",
+    nome: "Laboratório do Ateliê da Cris – Ponto de Coleta",
+    endereco: "1ª Travessa Adalgisa Silva Lima, nº 36, Térreo Fundo – São Gonçalo, Salvador/BA",
+    horario: "Segunda a sexta, das 14h às 17h (mediante agendamento)",
     // Google Maps > Compartilhar > Incorporar mapa > copie só o endereço que está dentro de src="..."
-    mapaEmbed: "",
+    mapaEmbed: "https://maps.google.com/maps?q=1%C2%AA%20Travessa%20Adalgisa%20Silva%20Lima%2C%2036%2C%20S%C3%A3o%20Gon%C3%A7alo%2C%20Salvador%20-%20BA&z=16&output=embed",
   },
 
   contato: {
@@ -34,11 +34,11 @@ window.CONFIG = {
 
   // Fotos das obras: coloque as fotos em img/ e troque "arquivo" e "titulo".
   obras: [
-    { arquivo: "img/obra-1.svg", titulo: "[Título da obra 1]", material: "Placas de circuito e fios" },
-    { arquivo: "img/obra-2.svg", titulo: "[Título da obra 2]", material: "Teclas de teclado" },
-    { arquivo: "img/obra-3.svg", titulo: "[Título da obra 3]", material: "Peças de celular" },
-    { arquivo: "img/obra-4.svg", titulo: "[Título da obra 4]", material: "Cabos e carregadores" },
-    { arquivo: "img/obra-5.svg", titulo: "[Título da obra 5]", material: "Componentes eletrônicos" },
-    { arquivo: "img/obra-6.svg", titulo: "[Título da obra 6]", material: "Mouses e CDs" },
+    { arquivo: "img/obras/porta-chaves.jpg", titulo: "Porta-chaves", material: "Placas de circuito, pentes de memória RAM e resina epóxi" },
+    { arquivo: "img/obras/arvore-de-natal.jpg", titulo: "Árvore de Natal decorativa", material: "Placas-mãe, processadores, discos rígidos e cabos" },
+    { arquivo: "img/obras/porta-copos.jpg", titulo: "Porta-copos", material: "Placas de circuito em resina epóxi e cortiça" },
+    { arquivo: "img/obras/relogio-de-mesa.jpg", titulo: "Relógio de mesa", material: "Placa-mãe de computador e prato de disco rígido" },
+    { arquivo: "img/obras/aviao-senta-pua.jpg", titulo: "Escultura Avião SENTA PUA", material: "Memórias RAM, motor de cooler com bobina e placas" },
+    { arquivo: "img/obras/robo-optimus.jpg", titulo: "Escultura Robô Optimus Prime", material: "Carcaças, discos e cabeçotes de HDs" },
   ],
 };
